@@ -30,5 +30,5 @@ modules:
         fi
     sources:
       - type: archive
-        url: https://download.ptilouk.net/nokta-2.0-flatpak-release.tar.gz
-        sha256: 29c8f98e290a7e5b8de8b6d1aa5af03c5a6909e32c1fa155a31a7a282be54b2c
+        url: https://download.ptilouk.net/nokta-2.0b-flatpak-release.tar.gz
+        sha256: 943131cb04af3ba46fef59f755e211970ef0631dad73b68fe3768684a5e39b85
